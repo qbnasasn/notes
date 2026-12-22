@@ -68,4 +68,4 @@ Run the container as your own UID (`user: "1000:1000"`) so files it creates stay
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
